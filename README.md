@@ -106,6 +106,7 @@ Plugin Minecraft pour serveurs <b>Paper 1.21.4 à 26.3</b>, par <b>SnkAlex</b>.<
 | **Sauvegarde** | SQLite, en arrière-plan, rien à installer |
 
 **Va plus loin avec les autres plugins Snk** (facultatifs) :
+- **[SnkBoss](https://github.com/SnkStudio/SnkBoss)** : de l'XP de clan pour chaque boss vaincu
 - **[SnkMeubles](https://github.com/SnkStudio/SnkMeubles)** : seuls les membres du clan meublent son territoire
 - **[SnkQuetes](https://github.com/SnkStudio/SnkQuetes)** : des quêtes qui donnent de l'XP de clan
 - **[SnkPNJ](https://github.com/SnkStudio/SnkPNJ)** : un personnage qui ouvre le menu du clan
